@@ -1,8 +1,6 @@
 
                               Employee Salary Prediction Using ANN
 
-<img width="1046" height="668" alt="Screenshot 2026-11-27 182019" src="https://github.com/user-attachments/assets/45caaa69-fc7e-4e5a-8bb5-286cc4386279" />
-
 Project Overview:
 
 This project predicts employee salaries using an Artificial Neural Network (ANN). Job-related data was collected through web scraping, processed using data cleaning and feature engineering techniques, and used to train a salary prediction model. The model estimates employee salaries based on factors such as job role, experience, skills, education, company size, and location.
