@@ -1,7 +1,7 @@
 
                               Employee Salary Prediction Using ANN
 
-<img width="1361" height="955" alt="Screenshot 2026-11-26 123256" src="https://github.com/user-attachments/assets/6fed1298-3872-402e-93f6-2d2dfe54e502" />
+<img width="852" height="717" alt="Screenshot 2026-11-27 182608" src="https://github.com/user-attachments/assets/b5fdd654-b309-4a9e-93ef-6bcb2caf4679" />
 
 Project Overview:
 
